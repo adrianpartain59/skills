@@ -1,29 +1,53 @@
 {
   "name": "adrian-skills",
   "description": "Every free Claude Code skill by Adrian Partain, in one marketplace.",
-  "owner": { "name": "Adrian Partain", "url": "https://github.com/adrianpartain59" },
+  "owner": {
+    "name": "Adrian Partain",
+    "url": "https://github.com/adrianpartain59"
+  },
   "plugins": [
     {
       "name": "tenfold",
-      "source": { "source": "github", "repo": "adrianpartain59/tenfold" },
+      "source": {
+        "source": "github",
+        "repo": "adrianpartain59/tenfold"
+      },
       "description": "Ten real, on-brand variations of any app screen, web page or paywall as mockups on localhost, then iterate on the one you pick.",
       "category": "design"
     },
     {
+      "name": "brand-first",
+      "source": {
+        "source": "github",
+        "repo": "adrianpartain59/brand-first"
+      },
+      "description": "Make a vibecoded or AI-made app screen look designed in six brand-first steps, with before and after side by side.",
+      "category": "design"
+    },
+    {
       "name": "reel-editor",
-      "source": { "source": "github", "repo": "adrianpartain59/reel-editor" },
+      "source": {
+        "source": "github",
+        "repo": "adrianpartain59/reel-editor"
+      },
       "description": "Raw talking-head takes to finished Reels, TikToks and Shorts: cuts, word-synced captions, graphics on the word, sound, QA. Runs locally.",
       "category": "video"
     },
     {
       "name": "headshots",
-      "source": { "source": "github", "repo": "adrianpartain59/headshots" },
+      "source": {
+        "source": "github",
+        "repo": "adrianpartain59/headshots"
+      },
       "description": "Professional headshots from ordinary photos that still look exactly like the person: grade, relight, frame, outfits, brand-colour finals.",
       "category": "image"
     },
     {
       "name": "seo-strategist",
-      "source": { "source": "github", "repo": "adrianpartain59/seo-strategist" },
+      "source": {
+        "source": "github",
+        "repo": "adrianpartain59/seo-strategist"
+      },
       "description": "An SEO + AI-answer (GEO) agency: keyword strategy sheet, a ready-to-paste plan for every page, and a local review site.",
       "category": "marketing"
     }
